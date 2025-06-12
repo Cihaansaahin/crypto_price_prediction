@@ -73,4 +73,4 @@ Makine öğrenmesi ve derin öğrenme (LSTM) ile kripto para fiyatlarını tahmi
 
 ---
 
-**Geliştirici:** [Cihan Şahin](https://github.com/Cihaansaahin) 
+**Geliştirici:** [Cihan Şahin](https://github.com/Cihaansaahin)
